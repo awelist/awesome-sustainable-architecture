@@ -66,6 +66,7 @@ Structural design calculators, biophilic material databases, and high-performanc
 
 - [PHPP (Passive House Planning Package)](https://passivehouse.com/) — Building performance modeling workbook and software for designing high-performance ultra-low energy and zero-heating buildings.
 - [THERM](https://windows.lbl.gov/software/therm) — Two-dimensional building heat-transfer analysis software developed by LBNL for evaluating thermal bridges and window frame performance.
+- [fenestration-code-tools](https://github.com/aigoup/fenestration-code-tools) — MIT-licensed TypeScript library for window envelope checks: California 2025 Title 24 window U-factor and SHGC limits by ZIP code, U-factor/R-value conversions between IP and SI, and IRC R310 egress opening checks.
 
 ## Open Green Building Rating Toolkits
 
