@@ -6,12 +6,11 @@ doc "Awesome Sustainable Architecture" {
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
-    custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
+    custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists"),
+    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ")
   ]
   toc = auto
 
-  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-  |
   | > A curated list of resources for sustainable architecture, building energy modeling (BEM), embodied carbon calculation, passive house design, mass timber structural analysis, daylight simulation, and green building certification frameworks.
   |
   | Sustainable architecture integrates environmental performance analysis, low-impact materials, biophilic principles, and energy-efficient building envelopes into architectural design workflows. By leveraging open-source simulation engines, dynamic thermal modeling tools, embodied carbon calculators, and environmental databases, architects and building performance engineers optimize building orientation, reduce operational and embodied carbon, ensure indoor air quality, and meet net-zero targets. This list is intended for architects, building performance analysts, structural engineers, sustainability consultants, and green building researchers.
@@ -82,6 +81,6 @@ doc "Awesome Sustainable Architecture" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
   }
 }
