@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for sustainable architecture, building energy modeling (BEM), embodied carbon calculation, passive house design, mass timber structural analysis, daylight simulation, and green building certification frameworks.
 
 Sustainable architecture integrates environmental performance analysis, low-impact materials, biophilic principles, and energy-efficient building envelopes into architectural design workflows. By leveraging open-source simulation engines, dynamic thermal modeling tools, embodied carbon calculators, and environmental databases, architects and building performance engineers optimize building orientation, reduce operational and embodied carbon, ensure indoor air quality, and meet net-zero targets. This list is intended for architects, building performance analysts, structural engineers, sustainability consultants, and green building researchers.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -75,10 +75,10 @@ Open datasets, scoring plugins, and compliance calculators for rating systems li
 
 ## Related Awesome Lists
 
-- [Awesome Environmental Data](https://github.com/brandonhimpfen/awesome-environmental-data) — Satellite Earth observation feeds, climate archives, and atmospheric telemetry.
-- [Awesome Circular Economy](https://github.com/brandonhimpfen/awesome-circular-economy) — Material flow analysis, life cycle assessment, and eco-design toolkits.
-- [Awesome Renewable Energy](https://github.com/brandonhimpfen/awesome-renewable-energy) — Solar PV modeling, wind assessment, battery storage frameworks, and smart grids.
-- [Awesome Open Source](https://github.com/brandonhimpfen/awesome-open-source) — Best practices, licensing standards, and community governance for open repositories.
+- [Awesome Environmental Data](https://github.com/awelist/awesome-environmental-data) — Satellite Earth observation feeds, climate archives, and atmospheric telemetry.
+- [Awesome Circular Economy](https://github.com/awelist/awesome-circular-economy) — Material flow analysis, life cycle assessment, and eco-design toolkits.
+- [Awesome Renewable Energy](https://github.com/awelist/awesome-renewable-energy) — Solar PV modeling, wind assessment, battery storage frameworks, and smart grids.
+- [Awesome Open Source](https://github.com/awelist/awesome-open-source) — Best practices, licensing standards, and community governance for open repositories.
 
 ## Contribute
 
